@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cbsrnimate</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f3e9; /* Warm background color */
+        }
+        .text-brown-custom {
+            color: #4b3832; /* Custom dark brown color */
+        }
+        .bg-brown-custom {
+            background-color: #4b3832; /* Custom dark brown color */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-lg fixed w-full z-10">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-brown-custom">
+                CBS Furnimate
+            </a>
+            <div class="flex items-center">
+                <div class="hidden md:flex items-center space-x-6 text-brown-custom font-medium">
+                    <a href="#services" class="hover:text-amber-700 transition-colors">บริการของเรา</a>
+                    <a href="#portfolio" class="hover:text-amber-700 transition-colors">ผลงานของเรา</a>
+                    <a href="#about" class="hover:text-amber-700 transition-colors">เกี่ยวกับเรา</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="nav-toggle" class="text-brown-custom focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="nav-menu" class="md:hidden hidden bg-white">
+            <a href="#services" class="block py-2 px-6 text-brown-custom hover:bg-gray-100 transition-colors">บริการของเรา</a>
+            <a href="#portfolio" class="block py-2 px-6 text-brown-custom hover:bg-gray-100 transition-colors">ผลงานของเรา</a>
+            <a href="#about" class="block py-2 px-6 text-brown-custom hover:bg-gray-100 transition-colors">เกี่ยวกับเรา</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-32 lg:pt-40 lg:pb-40 flex items-center justify-center min-h-[60vh]">
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://i.postimg.cc/h454d41w/Furniture-Repair-Service.png');">
+            <div class="absolute inset-0 bg-black opacity-50"></div>
+        </div>
+        <div class="container mx-auto px-6 relative text-white text-center">
+            <h1 class="text-4xl lg:text-6xl font-bold mb-4 leading-tight">คืนชีวิตให้เฟอร์นิเจอร์ตัวโปรดของคุณ</h1>
+            <p class="text-lg lg:text-xl mb-5 font-light">เราให้บริการซ่อมแซมเฟอร์นิเจอร์ทุกประเภทด้วยความใส่ใจและประณีต</p>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-brown-custom mb-4">บริการของเรา</h2>
+            <p class="text-md text-gray-600 mb-12 max-w-2xl mx-auto">
+                เรามีบริการซ่อมแซมเฟอร์นิเจอร์ที่หลากหลาย เพื่อตอบโจทย์ทุกความต้องการของคุณ
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-gray-50 rounded-lg p-8 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <svg class="h-16 w-16 mx-auto mb-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold text-brown-custom mb-2">ซ่อมเฟอร์นิเจอร์ไม้</h3>
+                    <p class="text-gray-600">แก้ไขรอยขีดข่วน, ขาหัก, และการทำสีใหม่ให้เฟอร์นิเจอร์ไม้ของคุณกลับมาสวยงาม</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="bg-gray-50 rounded-lg p-8 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <svg class="h-16 w-16 mx-auto mb-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold text-brown-custom mb-2">ซ่อมโซฟาและเบาะ</h3>
+                    <p class="text-gray-600">เปลี่ยนผ้าหุ้มเบาะ, ฟองน้ำ, และซ่อมแซมโครงสร้างโซฟา</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="bg-gray-50 rounded-lg p-8 shadow-md hover:shadow-xl transition-shadow duration-300">
+                    <svg class="h-16 w-16 mx-auto mb-4 text-amber-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    <h3 class="text-xl font-semibold text-brown-custom mb-2">ทำสีและเคลือบเงา</h3>
+                    <p class="text-gray-600">การทำสีใหม่และเคลือบเงาเพื่อปกป้องผิวเฟอร์นิเจอร์จากความเสียหาย</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Before & After) -->
+    <section id="portfolio" class="py-16 md:py-24 bg-f7f3e9">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-brown-custom mb-4">ผลงานของเรา</h2>
+            <p class="text-md text-gray-600 mb-12 max-w-2xl mx-auto">
+                ชมผลงานการซ่อมแซมเฟอร์นิเจอร์ของเราที่ผ่านมา
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Portfolio Item 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img class="w-full h-auto object-cover" src="https://placehold.co/600x400/8B4513/FFFFFF?text=Before" alt="Before repair of an old chair">
+                    <img class="w-full h-auto object-cover mt-4" src="https://placehold.co/600x400/4B3832/FFFFFF?text=After" alt="After repair of an old chair">
+                    <div class="p-4">
+                        <p class="text-sm text-gray-500">เก้าอี้ไม้เก่า</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img class="w-full h-auto object-cover" src="https://placehold.co/600x400/8B4513/FFFFFF?text=Before" alt="Before repair of a damaged table">
+                    <img class="w-full h-auto object-cover mt-4" src="https://placehold.co/600x400/4B3832/FFFFFF?text=After" alt="After repair of a damaged table">
+                    <div class="p-4">
+                        <p class="text-sm text-gray-500">โต๊ะอาหารมีรอยขีดข่วน</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <img class="w-full h-auto object-cover" src="https://placehold.co/600x400/8B4513/FFFFFF?text=Before" alt="Before repair of an old sofa">
+                    <img class="w-full h-auto object-cover mt-4" src="https://placehold.co/600x400/4B3832/FFFFFF?text=After" alt="After repair of an old sofa">
+                    <div class="p-4">
+                        <p class="text-sm text-gray-500">โซฟาเก่าขาด</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold text-brown-custom mb-4">เกี่ยวกับเรา</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                "เราให้บริการซ่อมแซมเฟอร์นิเจอร์ทุกประเภท โดยทีมช่างมืออาชีพที่พร้อมให้คำแนะนำและช่วยคุณเลือกวัสดุคุณภาพดี ทั้งหนัง ผ้า หรือวัสดุสังเคราะห์ต่างๆ ที่เหมาะกับงบประมาณและความต้องการของคุณ"
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-f7f3e9">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-bold text-brown-custom mb-4">ข้อมูลการติดต่อ</h3>
+                    <div class="flex items-center mb-2">
+                        <p class="text-gray-600">
+                            <span class="font-bold">โทรศัพท์:</span> <span id="phone-number">094-249-2288</span>
+                        </p>
+                        <!-- Copy phone number button -->
+                        <button id="copy-phone-btn" title="คัดลอกเบอร์โทร" class="ml-4 px-2 py-1 bg-amber-500 text-white rounded-full shadow-md hover:bg-amber-600 transition-colors focus:outline-none">
+                            <i class="fa-solid fa-copy"></i>
+                        </button>
+                    </div>
+                    <!-- Message box for copy confirmation -->
+                    <div id="copy-message" class="text-sm text-green-600 mt-2 hidden">
+                        คัดลอกเบอร์โทรศัพท์แล้ว!
+                    </div>
+                    <p class="text-gray-600 mb-2">
+                        <span class="font-bold">อีเมล:</span> cbs.furnimated@gmail.com
+                    </p>
+                    <!-- Social Media Links -->
+                    <div class="flex space-x-4 mb-4">
+                        <a href="https://www.facebook.com/people/CBS-Furnimate/61578882510370/" class="flex items-center text-gray-600 hover:text-amber-700 transition-colors" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-facebook-square text-2xl text-blue-600"></i>
+                        </a>
+                        <a href="https://line.me/R/ti/p/@294twzjw?from=page&searchId=294twzjw" class="flex items-center text-gray-600 hover:text-amber-700 transition-colors" target="_blank" rel="noopener noreferrer">
+                             <!-- Line icon from Font Awesome -->
+                            <i class="fab fa-line text-2xl text-green-500"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-600 mb-6">
+                        <span class="font-bold">ที่อยู่:</span> 103/5 ซอยจรัญสนิทวงศ์ 52 แขวงบางยี่ขัน บางพลัด กรุงเทพมหานคร 10700
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brown-custom text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 CBS Furnimate. สงวนลิขสิทธิ์</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for smooth scrolling, mobile nav, and copy-to-clipboard functionality -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Toggle mobile navigation menu
+        const navToggle = document.getElementById('nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('hidden');
+        });
+
+        // Hide mobile menu after clicking a link
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.add('hidden');
+            });
+        });
+
+        // Copy phone number to clipboard functionality
+        const copyPhoneBtn = document.getElementById('copy-phone-btn');
+        const phoneNumberSpan = document.getElementById('phone-number');
+        const copyMessage = document.getElementById('copy-message');
+
+        copyPhoneBtn.addEventListener('click', () => {
+            const phoneNumber = phoneNumberSpan.textContent;
+            
+            // Create a temporary input element
+            const tempInput = document.createElement('input');
+            tempInput.value = phoneNumber;
+            document.body.appendChild(tempInput);
+            
+            // Select and copy the text
+            tempInput.select();
+            document.execCommand('copy');
+            
+            // Remove the temporary input element
+            document.body.removeChild(tempInput);
+            
+            // Show the confirmation message
+            copyMessage.classList.remove('hidden');
+            
+            // Hide the message after 3 seconds
+            setTimeout(() => {
+                copyMessage.classList.add('hidden');
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
